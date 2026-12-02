@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">静屿</string>
+    <string name="tagline">呼吸之间，回到自己</string>
+    <string name="session_idle">准备好了就开始，给心放个假</string>
+    <string name="session_running">冥想进行中…</string>
+    <string name="phase_voice">语音引导 · 剩余 %1$s</string>
+    <string name="phase_music">纯音乐陪伴中，直到你设定的时间</string>
+    <string name="minus">－</string>
+    <string name="plus">＋</string>
+    <string name="start">开始冥想</string>
+    <string name="stop">结束冥想</string>
+    <string name="minutes_hint">10 / 15 / 20 / 30 / 45 分钟</string>
+    <string name="notif_channel">冥想播放</string>
+    <string name="notif_title">静屿 · 冥想</string>
+    <string name="notif_preparing">准备中…</string>
+    <string name="notif_playing">冥想中 · 剩余 %1$s</string>
+    <string name="notif_stop">结束</string>
+</resources>
